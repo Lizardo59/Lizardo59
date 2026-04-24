@@ -1,16 +1,19 @@
-## Hi there 👋
+# ¡Hola, soy Lizardo! 👋
 
-<!--
-**Lizardo59/Lizardo59** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Soy estudiante de **Ingeniería de Sistemas Computacionales** en Santo Domingo, RD. Me apasiona el desarrollo de aplicaciones de escritorio robustas, el diseño de bases de datos relacionales y la infraestructura de hardware de alto rendimiento.
 
-Here are some ideas to get you started:
+### 🛠️ Mi Stack Técnico y Habilidades
+* **Lenguajes & Frameworks:** C#, .NET (Windows Forms)
+* **Bases de Datos:** Microsoft SQL Server, SQLite
+* **Infraestructura IT:** Ensamblaje de PC (Z790, DDR5), Diagnóstico de Hardware, Soporte Técnico.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🚀 Proyectos Destacados
+* 📚 **Sistema de Gestión de Biblioteca:** Aplicación CRUD completa en C# con interfaz gráfica y base de datos relacional en SQL Server.
+* 🎬 **Sistema de Gestión de Cine:** Software de administración con base de datos local persistente en SQLite.
+
+### ⚡ Sobre Mí
+* 🎓 Actualmente cursando la carrera en la Universidad APEC (Unapec).
+* 🎮 En mis ratos libres soy creador de contenido digital y streamer en crecimiento ("Pippo").
+* 🎸 También toco la guitarra acústica y el piano para mantener la mente enfocada.
+
+📫 **Contáctame:** lizardo.cuevas59@gmail.com
